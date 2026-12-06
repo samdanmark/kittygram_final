@@ -1,4 +1,5 @@
 repo_owner: samdanmark
-kittygram_domain: http://localhost:9000
-taski_domain: http://localhost
+kittygram_domain: https://example.com
+taski_domain: https://example.com
 dockerhub_username: semtefri
+EDU_PROVISIONING_ID: 12345
