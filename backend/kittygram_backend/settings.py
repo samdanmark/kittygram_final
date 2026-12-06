@@ -116,3 +116,6 @@ REST_FRAMEWORK = {
     'PAGE_SIZE': 10,
 
 }
+
+DATE_INPUT_FORMATS = ['%d.%m.%Y']
+USE_L10N = False 
